@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шепот Востока</title>
+    
+    <!-- Подключаем стили GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #2c3e50;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            padding: 30px;
+        }
+        /* Стили для миниатюр */
+        .gallery-item {
+            display: block;
+            width: 200px;
+            height: 150px;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Картинки-миниатюры -->
+    <a href="images/1.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/1.jpg" alt="Фото 1" />
+    </a>
+    <a href="images/2.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/2.jpg" alt="Фото 2" />
+    </a>
+    <a href="images/3.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/3.jpg" alt="Фото 3" />
+    </a>
+    <a href="images/4.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/4.jpg" alt="Фото 4" />
+    </a>
+    <a href="images/5.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/5.jpg" alt="Фото 5" />
+    </a>
+    <a href="images/6.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/6.jpg" alt="Фото 6" />
+    </a>
+    <a href="images/7.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/7.jpg" alt="Фото 7" />
+    </a>
+    <a href="images/8.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/8.jpg" alt="Фото 8" />
+    </a>
+    <a href="images/9.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/9.jpg" alt="Фото 9" />
+    </a>
+    <a href="images/10.jpg" class="glightbox gallery-item" data-gallery="my-gallery">
+        <img src="images/10.jpg" alt="Фото 10" />
+    </a>
+
+    <!-- Подключаем скрипт GLightbox -->
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    
+    <!-- Активируем галерею -->
+    <script type="text/javascript">
+        const lightbox = GLightbox({
+            selector: '.glightbox',
+            touchNavigation: true,
+            loop: true
+        });
+    </script>
+
+</body>
+</html>
